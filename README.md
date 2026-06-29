@@ -28,9 +28,7 @@
 
 <br />
 
-<div align="center">
-  <img src="https://svg-banners.vercel.app/api?type=origin&text1=Portfolio%20in%20progress&width=1000&height=180" alt="Portfolio in progress divider" width="100%" />
-</div>
+
 
 ## About Me
 
