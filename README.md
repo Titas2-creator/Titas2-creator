@@ -4,12 +4,7 @@
 
   <br />
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=25&duration=2600&pause=900&color=6A2135&center=true&vCenter=true&width=720&lines=UI%2FUX+Designer;Design+Researcher;Visual+Storyteller;Creative+Problem+Solver;Lifelong+Learner" alt="Typing SVG animation" />
-  </a>
 
-  <br />
-  <br />
 
   <img src="https://komarev.com/ghpvc/?username=madhubani-kora&label=Profile%20Views&color=6A2135&style=flat-square" alt="Profile visitor counter" />
   <img src="https://img.shields.io/badge/Digital%20Product%20Design-F7F2EA?style=flat-square&labelColor=6A2135&color=F7F2EA" alt="Digital Product Design badge" />
